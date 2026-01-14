@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Burger & Grill 🍔</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+    /* LOGO */
+    .logo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    .logo:hover {
+      transform: scale(1.1);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+    }
+
+    /* BODY */
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #facc15, #3b3001);
+      background-size: 200% 200%;
+      animation: bgMove 6s ease-in-out infinite;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      font-family: 'Bebas Neue', sans-serif;
+      color: #000;
+    }
+
+    /* ANIMAÇÃO DO FUNDO */
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* CONTEÚDO */
+    .landing {
+      text-align: center;
+      animation: fadeUp 1.2s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .landing h1 {
+      font-size: 48px;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+    }
+
+    .landing p {
+      margin: 12px 0 30px;
+      font-size: 18px;
+      color: #000;
+    }
+
+    /* BOTÃO */
+    .landing button {
+      background: #000;
+      color: #facc15;
+      border: none;
+      padding: 16px 36px;
+      font-size: 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      animation: pulse 2.2s infinite;
+    }
+
+    .landing button:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="landing">
+  <img 
+    src="https://i.postimg.cc/0jhRSsw3/Chat-GPT-Image-12-de-jan-de-2026-14-57-35.png"
+    alt="Logo do app"
+    class="logo"
+  >
+
+  <h1>Burger & Grill</h1>
+  <p>Hambúrgueres artesanais feitos no ponto perfeito</p>
+  <button onclick="entrar()">Faça seu Pedido</button>
+</div>
+
+<script>
+function entrar() {
+  window.location.href = "programa.html";
+}
+</script>
+
+</body>
+</html>
